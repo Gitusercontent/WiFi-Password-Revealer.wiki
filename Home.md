@@ -1,0 +1,1 @@
+Welcome to the WiFi-Password-Revealer wiki! Version 0.3 of WiFi Password Revealer uses "netsh wlan show profile "" key=clear" to view the properties of the network and the view the password. This wiki might expand soon.
